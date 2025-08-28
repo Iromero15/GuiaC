@@ -1,0 +1,1 @@
+toMayus.o: toMayus.c

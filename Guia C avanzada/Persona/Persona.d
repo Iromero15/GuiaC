@@ -1,0 +1,1 @@
+Persona.o: Persona.c

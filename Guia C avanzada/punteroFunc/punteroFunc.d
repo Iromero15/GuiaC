@@ -1,0 +1,1 @@
+punteroFunc.o: punteroFunc.c

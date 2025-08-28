@@ -1,0 +1,1 @@
+monstruo.o: monstruo.c
